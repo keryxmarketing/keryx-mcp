@@ -140,6 +140,7 @@ choose **Connections**.
 - [Connection guide](https://keryxmarketing.com/mcp)
 - [Glama MCP connector](https://glama.ai/mcp/connectors/com.keryxmarketing/keryx)
 - [Pricing](https://keryxmarketing.com/pricing)
+- [Compare Keryx with other AI ad tools](https://keryxmarketing.com/compare)
 - [Examples](https://keryxmarketing.com/examples)
 - [Privacy](https://keryxmarketing.com/privacy)
 - [API and first-ad guide](https://app.keryxmarketing.com/developers)
